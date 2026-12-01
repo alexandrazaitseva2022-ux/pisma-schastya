@@ -187,6 +187,7 @@
   position: absolute;
   inset: 0 0 auto;
   width: 100%;
+  font-weight: 600;
   line-height: calc(18 * var(--u));
 }
 #rsvp #second-day-choice label {
