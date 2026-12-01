@@ -354,7 +354,7 @@
   stroke-linecap: round;
   fill: none;
 }
-.motion-ready .route { opacity: 0; transition: opacity 720ms ease; }
+.motion-ready .route { opacity: 0; transition: opacity 1000ms cubic-bezier(.36,.03,.35,1); }
 .motion-ready .route.route-visible { opacity: 1; }
 .motion-ready .reveal { opacity: 0; }
 .motion-ready .reveal.visible {

@@ -49,6 +49,7 @@ function playMusic() {
       gain.gain.value = 0;
       gain.connect(musicContext.destination);
       musicContext.createMediaElementSource(music).connect(gain);
+      music.volume = 1;
       musicGain = gain;
     } catch {
       // The audio element can still play if Web Audio is unavailable.
@@ -87,6 +88,10 @@ const namesImages = decodeImages(names);
 coverImages.then(loaded => {
   cover.classList.toggle('cover-animate', loaded && !reduceMotion.matches && !opening && !entering);
   cover.classList.remove('cover-preparing');
+  if (loaded && !opening && !entering) {
+    music.preload = 'metadata';
+    music.load();
+  }
 });
 
 function scheduleArrow() {
