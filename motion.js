@@ -29,7 +29,8 @@ function updateMusicLevel() {
   const release = Math.max(0, Math.min(1, (duration - music.currentTime) / fadeOutSeconds));
   const fadeIn = attack * attack * (3 - 2 * attack);
   const fadeOut = release * release * (3 - 2 * release);
-  const level = musicLevel * Math.min(fadeIn * fadeIn, fadeOut);
+  const gentleAttack = fadeIn * (.3 + .7 * fadeIn);
+  const level = musicLevel * Math.min(gentleAttack, fadeOut);
   if (musicGain) {
     const now = musicContext.currentTime;
     musicGain.gain.cancelScheduledValues(now);
@@ -407,7 +408,7 @@ function updateReveals(time, height, fast) {
   if (weekRecord.started === null) {
     routeGraphic.classList.remove('route-visible');
   } else if (!routeGraphic.classList.contains('route-visible')) {
-    const pause = weekRecord.immediate ? 0 : 470;
+    const pause = weekRecord.immediate ? 0 : 120;
     routeGraphic.style.transitionDelay = Math.max(0, weekRecord.started + pause - time) + 'ms';
     routeGraphic.classList.add('route-visible');
   }

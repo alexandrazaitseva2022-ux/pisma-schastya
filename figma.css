@@ -368,7 +368,7 @@
 .reveal.figma-swatch { --reveal-duration: 760ms; }
 .reveal.figma-surface { --reveal-duration: 830ms; }
 #calendar-week {
-  --reveal-duration: 1500ms;
+  --reveal-duration: 1200ms;
   --reveal-ease: cubic-bezier(.36,.03,.35,1);
 }
 .reveal.program-drawing { --reveal-duration: 800ms; scale: var(--icon-size, 1); }
