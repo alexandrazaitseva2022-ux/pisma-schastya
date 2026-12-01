@@ -413,8 +413,8 @@ function updateReveals(time, height, fast) {
   if (weekRecord.started === null) {
     routeGraphic.classList.remove('route-visible');
   } else if (!routeGraphic.classList.contains('route-visible')) {
-    const pause = weekRecord.immediate ? 0 : 120;
-    routeGraphic.style.transitionDelay = Math.max(0, weekRecord.started + pause - time) + 'ms';
+    const heartLag = weekRecord.immediate ? 0 : 120;
+    routeGraphic.style.transitionDelay = Math.max(0, weekRecord.started + heartLag - time) + 'ms';
     routeGraphic.classList.add('route-visible');
   }
 }
