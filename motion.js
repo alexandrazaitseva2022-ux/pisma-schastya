@@ -178,6 +178,10 @@ const routeHeight = routeGraphic.viewBox.baseVal.height;
 let routeSamples;
 let routeAnchors;
 let previousHeartPosition;
+let scheduledHeartFrame = null;
+let lastHeartFrame = 0;
+let displayedHeartY = null;
+let targetHeartY = null;
 
 function moveHeart(x, y, scale = 1, fill = 0) {
   const transform = 'translate(' + x.toFixed(2) + ' ' + y.toFixed(2) + ') scale(' + scale.toFixed(3) + ')';
@@ -209,8 +213,41 @@ function pointOnRoute(targetY) {
   return { x: a.x + (b.x - a.x) * mix, y: a.y + (b.y - a.y) * mix };
 }
 
-function updateHeart(height) {
+function drawHeart(positionY) {
+  const start = routeSamples[0];
+  if (positionY <= start.y) {
+    moveHeart(...heartHome);
+    return;
+  }
+
+  const point = pointOnRoute(positionY);
+  const departure = Math.min(1, (positionY - start.y) / 86);
+  const eased = departure * departure * (3 - 2 * departure);
+  const scale = 1 - .24 * eased;
+  const x = point.x + (heartHome[0] - start.x) * (1 - eased);
+  const y = point.y + (heartHome[1] - start.y) * (1 - eased);
+  moveHeart(x, y, scale, .42 * eased);
+}
+
+function stopHeartFrame() {
+  if (scheduledHeartFrame !== null) cancelAnimationFrame(scheduledHeartFrame);
+  scheduledHeartFrame = null;
+}
+
+function followHeart(time) {
+  const elapsed = Math.min(48, time - lastHeartFrame);
+  lastHeartFrame = time;
+  displayedHeartY += (targetHeartY - displayedHeartY) * (1 - Math.exp(-elapsed / 46));
+  const settled = Math.abs(targetHeartY - displayedHeartY) < .32;
+  if (settled) displayedHeartY = targetHeartY;
+  drawHeart(displayedHeartY);
+  scheduledHeartFrame = settled ? null : requestAnimationFrame(followHeart);
+}
+
+function updateHeart(height, fast, time) {
   if (reduceMotion.matches || !routeGraphic.classList.contains('route-visible')) {
+    stopHeartFrame();
+    displayedHeartY = null;
     moveHeart(...heartHome);
     return;
   }
@@ -221,20 +258,16 @@ function updateHeart(height) {
     const boundaries = [844, 1544];
     routeAnchors = [0, ...boundaries.map(y => routeSamples.findIndex(point => point.y >= y)), routeSamples.length - 1];
   }
-  const start = routeSamples[0];
-  const targetY = (height * .54 - area.top) * routeHeight / area.height;
-  if (targetY <= start.y) {
-    moveHeart(...heartHome);
-    return;
+  const scrollPosition = (height * .54 - area.top) * routeHeight / area.height;
+  targetHeartY = Math.max(routeSamples[0].y, Math.min(scrollPosition, routeSamples.at(-1).y));
+  if (displayedHeartY === null || fast) {
+    stopHeartFrame();
+    displayedHeartY = targetHeartY;
+    drawHeart(displayedHeartY);
+  } else if (scheduledHeartFrame === null && displayedHeartY !== targetHeartY) {
+    lastHeartFrame = time;
+    scheduledHeartFrame = requestAnimationFrame(followHeart);
   }
-
-  const point = pointOnRoute(targetY);
-  const departure = Math.min(1, (targetY - start.y) / 86);
-  const eased = departure * departure * (3 - 2 * departure);
-  const scale = 1 - .24 * eased;
-  const x = point.x + (heartHome[0] - start.x) * (1 - eased);
-  const y = point.y + (heartHome[1] - start.y) * (1 - eased);
-  moveHeart(x, y, scale, .42 * eased);
 }
 
 const reveals = [...invitation.querySelectorAll('.reveal')].map(element => ({
@@ -266,9 +299,12 @@ for (const record of reveals) {
     record.keepOrder = true;
     if ('revealAfterInk' in element.dataset) {
       revealByElement.get(prerequisite).keepOrder = true;
-      const inkTimes = [...prerequisite.querySelectorAll('.calligraphy')].map(ink =>
-        parseFloat(ink.style.getPropertyValue('--ink-start')) +
-        parseFloat(ink.style.getPropertyValue('--ink-duration')));
+      const inkLayers = prerequisite.matches('.calligraphy')
+        ? [prerequisite] : [...prerequisite.querySelectorAll('.calligraphy')];
+      const inkTimes = inkLayers.map(ink => {
+        const style = getComputedStyle(ink);
+        return parseFloat(style.getPropertyValue('--ink-start')) + parseFloat(style.getPropertyValue('--ink-duration'));
+      });
       record.gap += Math.max(...inkTimes);
     }
   } else if (element.dataset.programEvent) {
@@ -371,7 +407,8 @@ function updateReveals(time, height, fast) {
   if (weekRecord.started === null) {
     routeGraphic.classList.remove('route-visible');
   } else if (!routeGraphic.classList.contains('route-visible')) {
-    routeGraphic.style.transitionDelay = Math.max(0, weekRecord.started - time) + 'ms';
+    const pause = weekRecord.immediate ? 0 : 470;
+    routeGraphic.style.transitionDelay = Math.max(0, weekRecord.started + pause - time) + 'ms';
     routeGraphic.classList.add('route-visible');
   }
 }
@@ -423,7 +460,7 @@ function drawScrollFrame(time) {
     updateReveals(time, height, fast);
     updateDrawingAccents(time, height);
   }
-  updateHeart(height);
+  updateHeart(height, fast, time);
 }
 
 function requestScrollFrame() {
