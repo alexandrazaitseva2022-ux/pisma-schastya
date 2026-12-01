@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffdf8">
+  <meta name="description" content="Приглашение на свадьбу Александра и Александры, 25 мая 2027 года">
+  <title>Письма счастья · Александр и Александра</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preload" href="assets/CormorantGaramond-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/Manrope.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="figma.css">
+  <script src="rsvp-config.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+  <section class="intro scene cover-preparing" id="cover" aria-labelledby="cover-title">
+      <img class="figma-layer cover-caption" style="--x:36;--y:97;--w:212;--fh:69" src="assets/hd/cover-title.webp" width="212" height="69" alt="" aria-hidden="true">
+      <img class="figma-layer cover-caption" style="--x:94;--y:701;--w:187;--fh:49" src="assets/hd/cover-hint.webp" width="187" height="49" alt="" aria-hidden="true">
+      <img class="figma-layer cover-caption" style="--x:143;--y:764;--w:89;--fh:28" src="assets/hd/cover-skip.webp" width="89" height="28" alt="" aria-hidden="true">
+    <h1 class="cover-title figma-source-text" id="cover-title">Вам летит<br>послание</h1>
+    <div class="cover-flight" aria-hidden="true">
+      <div class="envelope-arrival">
+        <img class="figma-layer envelope-rest" style="--x:34;--y:444.333;--w:322;--fh:197.667" src="assets/hd/cover-envelope.webp" width="322" height="198" alt="" fetchpriority="high">
+        <div class="envelope-model">
+          <img class="envelope-back" src="assets/hd/envelope-back.webp" alt="">
+          <div class="envelope-insert"></div>
+          <img class="envelope-pocket" src="assets/hd/envelope-pocket.webp" alt="">
+          <div class="envelope-hinge">
+            <img class="envelope-liner" src="assets/hd/envelope-liner.webp" alt="">
+            <img class="envelope-flap" src="assets/hd/envelope-flap.webp" alt="">
+          </div>
+        </div>
+      </div>
+      <img class="figma-layer swallow swallow-near" style="--x:39;--y:276;--w:186.333;--fh:205" src="assets/hd/cover-near.webp" width="186" height="205" alt="" fetchpriority="high">
+      <img class="figma-layer swallow swallow-far" style="--x:214;--y:203;--w:129.333;--fh:135" src="assets/hd/cover-far.webp" width="129" height="135" alt="" fetchpriority="high">
+    </div>
+    <button class="open-envelope" type="button" aria-label="Открыть приглашение" aria-describedby="open-hint"></button>
+    <p class="open-hint figma-source-text" id="open-hint">Нажмите на конверт,<br>чтобы открыть приглашение</p>
+    <button class="skip" type="button">Пропустить</button>
+  </section>
+
+  <div id="letter-light" aria-hidden="true"><div class="letter-glow"></div></div>
+  <audio id="background-music" src="assets/wedding-theme.aac" data-duration="245.853" preload="none"></audio>
+  <main id="invitation" hidden>
+    <section class="names scene" id="names" aria-labelledby="couple">
+      <img class="figma-layer names-title" style="--x:40;--y:75;--w:295;--fh:24" src="assets/hd/names-title.webp" width="295" height="24" alt="" aria-hidden="true">
+      <img class="figma-layer wing-top" style="--x:246;--y:99;--w:109.333;--fh:197" src="assets/hd/names-wing.webp" width="109" height="197" alt="" aria-hidden="true">
+      
+      <img class="figma-layer name first-name" style="--x:26.3333;--y:185.667;--w:312.667;--fh:156" src="assets/hd/name-first.webp" width="313" height="156" alt="" aria-hidden="true">
+      <img class="figma-layer name conjunction" style="--x:168.667;--y:302.667;--w:39.6667;--fh:35.3333" src="assets/hd/name-and.webp" width="40" height="35" alt="" aria-hidden="true">
+      <img class="figma-layer name second-name" style="--x:28.6667;--y:309.667;--w:329.667;--fh:147.333" src="assets/hd/name-second.webp" width="330" height="147" alt="" aria-hidden="true">
+      <img class="figma-layer photo" style="--x:79.6667;--y:437;--w:226.333;--fh:262.667" src="assets/hd/names-photo.webp" width="226" height="263" alt="" aria-hidden="true">
+      <img class="figma-layer hint-ink" style="--x:101;--y:707;--w:173;--fh:46" src="assets/hd/names-hint.webp" width="173" height="46" alt="" aria-hidden="true">
+      <img class="figma-layer arrow-ink" style="--x:178;--y:770;--w:19;--fh:21" src="assets/hd/names-arrow.webp" width="19" height="21" alt="" aria-hidden="true">
+      <p class="names-title figma-source-text">Приглашаем на нашу свадьбу</p>
+      <h1 id="couple" tabindex="-1">
+        <span class="sr-only">Александр и Александра</span>
+      </h1>
+      <img class="figma-source-text" src="assets/hd/names-photo.webp" alt="Александр и Александра на черно-белой фотографии">
+      <a class="scroll-hint" href="#date">Листайте вниз,<br>чтобы узнать подробности<span aria-hidden="true"></span></a>
+      <button class="music-toggle" type="button">Включить музыку</button>
+    </section>
+
+    <div class="route-area">
+      <section class="date scene" id="date" aria-labelledby="date-title">
+      <img class="figma-layer figma-surface reveal" id="date-card" data-reveal-after="date-question" data-reveal-gap="1250" style="--x:28;--y:329;--w:318;--fh:404" src="assets/hd/date-paper.webp" width="318" height="404" alt="" aria-hidden="true">
+      <img class="figma-layer reveal" id="date-heading" style="--x:50;--y:74;--w:275;--fh:67" src="assets/hd/date-heading.webp" width="275" height="67" alt="" aria-hidden="true">
+      <img class="figma-layer reveal" id="date-intro-art" data-reveal-after="date-heading" data-reveal-gap="260" style="--x:52;--y:147;--w:271;--fh:70" src="assets/hd/date-intro.webp" width="271" height="70" alt="" aria-hidden="true">
+      <img class="figma-layer reveal calligraphy" id="date-question" data-reveal-after="date-intro-art" data-reveal-gap="360" style="--x:101;--y:233;--w:172;--fh:90;--ink-start:90ms;--ink-duration:1120ms" src="assets/hd/date-when-ink.webp" width="172" height="90" alt="" aria-hidden="true">
+      <img class="figma-layer reveal" id="date-month" data-reveal-after="date-card" data-reveal-gap="300" style="--x:132;--y:353.333;--w:111.667;--fh:21" src="assets/hd/date-month.webp" width="112" height="21" alt="" aria-hidden="true">
+      <img class="figma-layer reveal" id="date-number" data-reveal-after="date-month" data-reveal-gap="210" style="--x:142.333;--y:419.333;--w:88;--fh:72.3333" src="assets/hd/date-number.webp" width="88" height="72" alt="" aria-hidden="true">
+      <img class="figma-layer reveal calligraphy" id="date-weekday" data-reveal-after="date-number" data-reveal-gap="240" style="--x:127.667;--y:520.667;--w:127.333;--fh:56" src="assets/hd/date-weekday.webp" width="127" height="56" alt="" aria-hidden="true">
+      <img class="figma-layer reveal" id="calendar-week" data-reveal-after="date-weekday" data-reveal-gap="610" style="--x:52;--y:590;--w:272;--fh:48" src="assets/hd/date-week.webp" width="272" height="48" alt="" aria-hidden="true">
+        <h2 class="date-title figma-source-text" id="date-title">Дорогие родные<br>и близкие</h2>
+        <p class="date-intro figma-source-text">Впереди день, которого мы ждем с особенным трепетом. И нам очень хочется прожить его рядом с вами.</p>
+        <p class="when script figma-source-text">Когда?</p>
+        
+        <p class="month figma-source-text">Май 2027</p>
+        <time datetime="2027-05-25" class="big-date figma-source-text">25</time>
+        <p class="tuesday script figma-source-text">вторник</p>
+        <ol class="week figma-source-text" aria-label="Неделя с 24 по 30 мая 2027 года">
+          <li><span>ПН</span>24</li><li aria-current="date"><span>ВТ</span>25</li><li><span>СР</span>26</li><li><span>ЧТ</span>27</li><li><span>ПТ</span>28</li><li><span>СБ</span>29</li><li><span>ВС</span>30</li>
+        </ol>
+      </section>
+
+      <section class="place scene" id="place" aria-labelledby="place-title">
+      <img class="figma-layer reveal" style="--x:121;--y:58;--w:136;--fh:37" src="assets/hd/place-heading.webp" width="136" height="37" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" style="--x:46;--y:123;--w:283;--fh:242" src="assets/hd/place-ceremony.webp" width="283" height="242" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" style="--x:51;--y:475;--w:273;--fh:180" src="assets/hd/place-reception.webp" width="273" height="180" alt="" aria-hidden="true" loading="lazy">
+        <h2 id="place-title" class="place-title figma-source-text">Место</h2>
+        <article class="venue ceremony">
+          
+          <div class="figma-source-text"><h3>Дворец бракосочетания № 2</h3>
+          <p>Фурштатская улица, 52, Санкт-Петербург</p></div>
+          <a href="https://yandex.ru/maps/2/saint-petersburg/house/furshtatskaya_ulitsa_52/Z0kYdQFkQUIGQFtjfXV1dH9qZQ==/?ll=30.364871%2C59.945392&amp;z=16" target="_blank" rel="noopener noreferrer">Открыть на карте<span class="sr-only"> · Дворец бракосочетания</span></a>
+        </article>
+        <article class="venue reception">
+          
+          <div class="figma-source-text"><h3>Royal Beach</h3>
+          <p>Крестовский остров, Санкт-Петербург</p></div>
+          <a href="https://yandex.ru/maps/org/royal_beach/1028793374/?ll=30.231930%2C59.968912&amp;z=14" target="_blank" rel="noopener noreferrer">Открыть на карте<span class="sr-only"> · Royal Beach</span></a>
+        </article>
+      </section>
+
+      <section class="program scene" id="program" aria-labelledby="program-title">
+      <img class="figma-layer figma-surface" style="--x:0;--y:0;--w:375;--fh:812" src="assets/hd/program-paper.webp" width="375" height="812" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" style="--x:51;--y:76;--w:273;--fh:32" src="assets/hd/program-heading.webp" width="273" height="32" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal figma-spark" style="--x:314;--y:44;--w:37;--fh:29" src="assets/hd/sparks.webp" width="37" height="29" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" data-reveal-group="program" data-program-event="gathering" style="--x:36;--y:141;--w:188;--fh:77" src="assets/hd/program-gathering.webp" width="188" height="77" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" data-reveal-group="program" data-program-event="registration" style="--x:169;--y:240;--w:184;--fh:73" src="assets/hd/program-registration.webp" width="184" height="73" alt="" aria-hidden="true" loading="lazy">
+      <div class="figma-layer reveal program-drawing ring-art" data-program-icon="registration" style="--x:44;--y:229;--w:53;--fh:52" aria-hidden="true"><img class="ring-pair" src="assets/hd/rings.webp" alt=""><img class="ring-spark" style="--spark-wait:0ms" src="assets/hd/ring-spark-1.webp" alt=""><img class="ring-spark" style="--spark-wait:230ms" src="assets/hd/ring-spark-2.webp" alt=""></div>
+      <img class="figma-layer reveal" data-reveal-group="program" data-program-event="transfer" style="--x:36;--y:338;--w:112;--fh:35" src="assets/hd/program-transfer.webp" width="112" height="35" alt="" aria-hidden="true" loading="lazy">
+      <div class="figma-layer reveal program-drawing car-art" data-program-icon="transfer" style="--x:285;--y:329;--w:64;--fh:46" aria-hidden="true"><img src="assets/hd/car.webp" alt=""></div>
+      <img class="figma-layer reveal" data-reveal-group="program" data-program-event="drinks" style="--x:191;--y:434;--w:155;--fh:60" src="assets/hd/program-drinks.webp" width="155" height="60" alt="" aria-hidden="true" loading="lazy">
+      <div class="figma-layer reveal program-drawing glasses-art" data-program-icon="drinks" style="--x:48;--y:451;--w:49;--fh:57" aria-hidden="true"><img class="glass-left" src="assets/hd/glass-left.webp" alt=""><img class="glass-right" src="assets/hd/glass-right.webp" alt=""><img class="glass-sparks" src="assets/hd/glass-sparks.webp" alt=""></div>
+      <img class="figma-layer reveal" data-reveal-group="program" data-program-event="dinner" style="--x:37;--y:530;--w:151;--fh:57" src="assets/hd/program-dinner.webp" width="151" height="57" alt="" aria-hidden="true" loading="lazy">
+      <div class="figma-layer reveal program-drawing plate-art" data-program-icon="dinner" style="--x:289;--y:553;--w:58;--fh:48" aria-hidden="true"><img class="plate-center" src="assets/hd/plate-center.webp" alt=""><img class="plate-utensil plate-fork" src="assets/hd/plate-fork.webp" alt=""><img class="plate-utensil plate-knife" src="assets/hd/plate-knife.webp" alt=""></div>
+      <img class="figma-layer reveal" data-reveal-group="program" data-program-event="farewell" style="--x:184;--y:628;--w:168;--fh:60" src="assets/hd/program-farewell.webp" width="168" height="60" alt="" aria-hidden="true" loading="lazy">
+      <div class="figma-layer reveal program-drawing firework-art" data-program-icon="farewell" style="--x:48;--y:660;--w:54;--fh:49" aria-hidden="true">
+        <img class="firework-still" src="assets/hd/firework.webp" alt="">
+        <div class="firework-burst">
+          <img class="firework-center" src="assets/hd/firework-center.webp" alt="">
+          <img class="firework-ray" style="--ray-wait:0ms" src="assets/hd/firework-ray-1.webp" alt="">
+          <img class="firework-ray" style="--ray-wait:37ms" src="assets/hd/firework-ray-2.webp" alt="">
+          <img class="firework-ray" style="--ray-wait:74ms" src="assets/hd/firework-ray-3.webp" alt="">
+          <img class="firework-ray" style="--ray-wait:111ms" src="assets/hd/firework-ray-4.webp" alt="">
+          <img class="firework-ray" style="--ray-wait:148ms" src="assets/hd/firework-ray-5.webp" alt="">
+          <img class="firework-ray" style="--ray-wait:var(--last-ray-delay)" src="assets/hd/firework-ray-6.webp" alt="">
+        </div>
+      </div>
+        <h2 id="program-title" class="program-title figma-source-text">Программа дня</h2>
+        <ol class="program-events figma-source-text">
+          <li class="event gathering"><time datetime="14:50">14:50</time><h3>Сбор гостей</h3><p>Дворец бракосочетания № 2</p></li>
+          <li class="event registration"><time datetime="15:20">15:20</time><h3>Тот самый момент</h3><p>Регистрация</p></li>
+          <li class="event transfer"><h3>Трансфер</h3></li>
+          <li class="event drinks"><time datetime="17:00">17:00</time><h3>Фуршет у воды</h3></li>
+          <li class="event dinner"><time datetime="17:30">17:30</time><h3>Начало банкета</h3></li>
+          <li class="event farewell"><time datetime="23:00">23:00</time><h3>До новых встреч</h3></li>
+        </ol>
+      </section>
+
+      <svg class="route" viewBox="0 0 375 2356" preserveAspectRatio="none" aria-hidden="true">
+        <path id="heart-route" d="M108.5 636 L108.625 640 L109.125 644 L110.125 648 L111.75 652 L114.25 656 L117.625 660 L121.875 664 L127.375 668 L134.125 672 L141.75 676 L150.125 680 L159.25 684 L169.125 688 L179.625 692 L190.5 696 L201.375 700 L211.75 704 L221.375 708 L230.375 712 L238.625 716 L246.125 720 L253.125 724 L259.25 728 L264.5 732 L269.25 736 L273.5 740 L277.5 744 L281.25 748 L284.5 752 L287.375 756 L289.875 760 L292.125 764 L294.25 768 L296.125 772 L298 776 L299.75 780 L301.125 784 L302.5 788 L303.875 792 L305 796 L305.875 800 L306.5 804 L307.125 808 L307.875 812 L308.5 816 L309 820 L309.5 824 L309.875 828 L310 832 L310.125 836 L310.375 840 L310.5 844 L310.5 848 L310.625 852 L310.875 856 L311.125 860 L311.375 864 L311.625 868 L312 872 L312.5 876 L313 880 L313.5 884 L314 888 L314.625 892 L315.375 896 L316.125 900 L317 904 L317.875 908 L318.625 912 L319.5 916 L320.5 920 L321.5 924 L322.5 928 L323.5 932 L324.5 936 L325.5 940 L326.5 944 L327.375 948 L328.125 952 L329 956 L329.875 960 L330.5 964 L331.125 968 L331.875 972 L332.5 976 L333 980 L333.5 984 L333.875 988 L334.125 992 L334.5 996 L334.875 1000 L335.125 1004 L335.375 1008 L335.5 1012 L335.5 1016 L335.5 1020 L335.625 1024 L335.875 1028 L336 1032 L336 1036 L336 1040 L336 1044 L336.125 1048 L336.375 1052 L336.5 1056 L336.5 1060 L336.625 1064 L337 1068 L337.375 1072 L337.625 1076 L338 1080 L338.5 1084 L339.125 1088 L340 1092 L341 1096 L342 1100 L343.125 1104 L344.5 1108 L345.875 1112 L347 1116 L348 1120 L349 1124 L350 1128 L351 1132 L351.875 1136 L352.625 1140 L353.375 1144 L353.875 1148 L354.125 1152 L354.375 1156 L354.5 1160 L354.5 1164 L354.375 1168 L354 1172 L353.5 1176 L352.875 1180 L351.875 1184 L350.5 1188 L349 1192 L347.25 1196 L345.125 1200 L342.875 1204 L340.375 1208 L337.25 1212 L333.375 1216 L328.75 1220 L323.125 1224 L316.125 1228 L307.5 1232 L296.5 1236 L281.5 1240 L260.625 1244 L231.625 1248 L196.125 1252 L163.25 1256 L140 1260 L124.5 1264 L112.625 1268 L102.625 1272 L93.875 1276 L86.125 1280 L79.25 1284 L73.125 1288 L67.625 1292 L62.625 1296 L58.125 1300 L54.125 1304 L50.625 1308 L47.625 1312 L44.875 1316 L42.25 1320 L40.125 1324 L38.5 1328 L36.875 1332 L35.25 1336 L34 1340 L33 1344 L32 1348 L31.125 1352 L30.5 1356 L30 1360 L29.5 1364 L29 1368 L28.5 1372 L28.125 1376 L27.875 1380 L27.625 1384 L27.5 1388 L27.5 1392 L27.375 1396 L27.125 1400 L27 1404 L27 1408 L27.125 1412 L27.375 1416 L27.5 1420 L27.5 1424 L27.5 1428 L27.625 1432 L27.875 1436 L28 1440 L28.125 1444 L28.375 1448 L28.5 1452 L28.625 1456 L28.875 1460 L29.125 1464 L29.5 1468 L30 1472 L30.5 1476 L31 1480 L31.5 1484 L32 1488 L32.5 1492 L33 1496 L33.5 1500 L34.125 1504 L34.875 1508 L35.5 1512 L36 1516 L36.5 1520 L36.875 1524 L37.125 1528 L37.375 1532 L37.5 1536 L37.5 1540 L37.5 1544 L37.5 1548 L38.625 1552 L41.125 1556 L41.125 1560 L38 1564 L36 1568 L35.5 1572 L35 1576 L34.375 1580 L33.625 1584 L33 1588 L32.5 1592 L31.875 1596 L31.125 1600 L30.5 1604 L29.75 1608 L28.875 1612 L28.375 1616 L28.125 1620 L27.875 1624 L27.625 1628 L27.5 1632 L27.5 1636 L27.5 1640 L27.625 1644 L28.125 1648 L29 1652 L30 1656 L31.5 1660 L34.375 1664 L39.25 1668 L47.5 1672 L63.25 1676 L91.25 1680 L126.5 1684 L156.5 1688 L177.25 1692 L192.375 1696 L204.375 1700 L214 1704 L221.75 1708 L228.125 1712 L233.25 1716 L237.25 1720 L240.375 1724 L242.625 1728 L243.875 1732 L244.25 1736 L243.875 1740 L242.75 1744 L240.875 1748 L237.875 1752 L233.25 1756 L226.625 1760 L217.25 1764 L204.875 1768 L190.875 1772 L177.75 1776 L167.25 1780 L159.625 1784 L154.5 1788 L151.25 1792 L149 1796 L147.25 1800 L146 1804 L145 1808 L144.125 1812 L143.625 1816 L143.5 1820 L143.625 1824 L144.125 1828 L144.875 1832 L145.75 1836 L146.875 1840 L148.25 1844 L150.125 1848 L152.25 1852 L154.125 1856 L156 1860 L158.25 1864 L161 1868 L164 1872 L167 1876 L170 1880 L173.125 1884 L176.375 1888 L179.625 1892 L183.25 1896 L187 1900 L190.125 1904 L193 1908 L195.875 1912 L198.5 1916 L200.875 1920 L203 1924 L204.875 1928 L206.25 1932 L207 1936 L207.375 1940 L207.25 1944 L206.375 1948 L204.625 1952 L201.875 1956 L198.375 1960 L194.25 1964 L189.5 1968 L184.375 1972 L179 1976 L173.5 1980 L168 1984 L162.875 1988 L158.625 1992 L155.125 1996 L152.25 2000 L150.25 2004 L149.125 2008 L148.625 2012 L148.625 2016 L149.125 2020 L150 2024 L151.375 2028 L153.5 2032 L156.25 2036 L159.625 2040 L163.5 2044 L167.75 2048 L172.5 2052 L177.5 2056 L182.5 2060 L187.625 2064 L193 2068 L198.375 2072 L203.25 2076 L207.375 2080 L211 2084 L214.25 2088 L216.875 2092 L218.75 2096 L219.75 2100 L220.25 2104 L220.625 2108 L220.25 2112 L218.875 2116 L217 2120 L214.625 2124 L211.375 2128 L207.125 2132 L202.125 2136 L196.875 2140 L191.5 2144 L186.25 2148 L181.375 2152 L176.75 2156 L172.5 2160 L168.625 2164 L165.125 2168 L162.25 2172 L160 2176 L158.125 2180 L156.625 2184 L155.5 2188 L154.625 2192 L154 2196 L153.625 2200 L153.625 2204 L154.125 2208 L155 2212 L156.25 2216 L158.25 2220 L160.875 2224 L163.875 2228 L167.5 2232 L171.625 2236 L176.25 2240 L181.75 2244 L188.125 2248 L195.375 2252 L203.5 2256 L212.125 2260 L220.875 2264 L229.5 2268 L237.625 2272 L244.75 2276 L250.625 2280 L255.5 2284 L259.5 2288 L261.875 2292"/>
+        <image href="assets/hd/route-clean.webp" width="375" height="2356" mask="url(#heart-mask)"/>
+
+        <defs>
+          <path id="heart-outline" d="M0 -7 C-7 -13 -14 -14 -17 -6 C-19 1 -11 7 0 12 C10 7 19 0 17 -7 C14 -15 7 -14 0 -7Z"/>
+          <mask id="heart-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="375" height="2356">
+            <rect width="375" height="2356" fill="white"/>
+            <use id="heart-cutout" href="#heart-outline" transform="translate(109 625)" fill="black" stroke="none"/>
+          </mask>
+        </defs>
+        <g id="travel-heart" transform="translate(109 625)">
+          <use class="heart-fill" href="#heart-outline" fill="#86afd0" fill-opacity="0"/>
+          <use class="heart-outline" href="#heart-outline"/>
+
+        </g>
+      </svg>
+    </div>
+
+    <section class="dress paper-section" id="dress" aria-labelledby="dress-title">
+      <img class="figma-layer figma-surface" style="--x:0;--y:0;--w:375;--fh:660" src="assets/hd/dress-paper-plain.webp" width="375" height="660" alt="" aria-hidden="true" loading="lazy">
+      <svg class="transition-branch reveal" data-reveal-after="dress-note" data-reveal-after-ink data-reveal-gap="90" viewBox="0 0 375 208" aria-hidden="true">
+        <defs>
+          <mask id="growing-stem-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="375" height="208">
+            <rect class="branch-complete" width="375" height="208" fill="white"/>
+            <g fill="none" stroke="white" stroke-width="21" stroke-linecap="round">
+              <path class="branch-line branch-tip" pathLength="1" d="M347 68 C354 52 357 34 359 23"/>
+              <path class="branch-line branch-trail" pathLength="1" d="M347 68 C331 83 318 99 312 116 C303 136 295 155 276 166 C255 179 226 172 202 186 L181 197"/>
+            </g>
+            <g fill="white">
+              <ellipse class="branch-bloom" style="--bloom:420ms" cx="359" cy="23" rx="15" ry="15"/>
+              <ellipse class="branch-bloom" style="--bloom:520ms" cx="357" cy="49" rx="20" ry="16"/>
+              <ellipse class="branch-bloom" style="--bloom:570ms" cx="344" cy="68" rx="24" ry="13"/>
+              <ellipse class="branch-bloom" style="--bloom:710ms" cx="320" cy="103" rx="21" ry="19"/>
+              <ellipse class="branch-bloom" style="--bloom:840ms" cx="310" cy="129" rx="20" ry="17"/>
+              <ellipse class="branch-bloom" style="--bloom:1020ms" cx="282" cy="157" rx="15" ry="16"/>
+              <ellipse class="branch-bloom" style="--bloom:1170ms" cx="242" cy="174" rx="37" ry="18"/>
+              <ellipse class="branch-bloom" style="--bloom:1380ms" cx="186" cy="194" rx="26" ry="15"/>
+            </g>
+          </mask>
+        </defs>
+        <image href="assets/hd/transition-stems.webp" x="160" width="215" height="208" mask="url(#growing-stem-mask)"/>
+      </svg>
+      <img class="figma-layer reveal" style="--x:94;--y:63;--w:187;--fh:38" src="assets/hd/dress-heading.webp" width="187" height="38" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" style="--x:58;--y:141;--w:261;--fh:53" src="assets/hd/dress-intro.webp" id="dress-intro" width="261" height="53" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal figma-swatch" data-reveal-group="palette" style="--x:52;--y:229;--w:39;--fh:41;--i:0" src="assets/hd/swatch-0.webp" width="39" height="41" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal figma-swatch" data-reveal-group="palette" style="--x:99;--y:229;--w:39;--fh:41;--i:1" src="assets/hd/swatch-1.webp" width="39" height="41" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal figma-swatch" data-reveal-group="palette" style="--x:145;--y:229;--w:39;--fh:41;--i:2" src="assets/hd/swatch-2.webp" width="39" height="41" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal figma-swatch" data-reveal-group="palette" style="--x:192;--y:229;--w:39;--fh:41;--i:3" src="assets/hd/swatch-3.webp" width="39" height="41" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal figma-swatch" data-reveal-group="palette" style="--x:238;--y:229;--w:39;--fh:41;--i:4" src="assets/hd/swatch-4.webp" width="39" height="41" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal figma-swatch" data-reveal-group="palette" style="--x:285;--y:229;--w:39;--fh:41;--i:5" src="assets/hd/swatch-5.webp" width="39" height="41" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" style="--x:59;--y:296;--w:260;--fh:52" src="assets/hd/dress-women.webp" width="260" height="52" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" style="--x:36;--y:364;--w:303;--fh:57" src="assets/hd/dress-men.webp" width="303" height="57" alt="" aria-hidden="true" loading="lazy">
+      <div class="figma-layer reveal dress-note" id="dress-note" style="--x:23;--y:480;--w:328;--fh:102" aria-hidden="true">
+        <img class="note-paper" src="assets/hd/dress-note-paper.webp" width="328" height="102" alt="" loading="lazy">
+        <img class="note-ink calligraphy" style="--ink-x:11;--ink-y:8;--ink-w:309;--ink-h:45;--ink-start:330ms;--ink-duration:1520ms" src="assets/hd/dress-note-ink-1.webp" width="309" height="45" alt="" loading="lazy">
+        <img class="note-ink calligraphy" style="--ink-x:102;--ink-y:49;--ink-w:126;--ink-h:29;--ink-start:1410ms;--ink-duration:1000ms" src="assets/hd/dress-note-ink-2.webp" width="126" height="29" alt="" loading="lazy">
+      </div>
+      <h2 class="figma-source-text" id="dress-title">Дресс-код</h2>
+      <p class="figma-source-text">Будем рады, если вы выберете наряд<br>в мягких весенних оттенках.</p>
+      <ul class="figma-source-text" aria-label="Палитра дресс-кода">
+        <li>Небесно-голубой</li>
+        <li>Лавандовый</li>
+        <li>Нежно-розовый</li>
+        <li>Светло-желтый</li>
+        <li>Шалфейный</li>
+        <li>Персиковый</li>
+      </ul>
+      <p class="figma-source-text">Дорогие девушки, белый и бежевый<br>оставьте для образа невесты.</p>
+      <p class="figma-source-text">Для мужчин подойдут классические<br>темные костюмы со светлыми рубашками.</p>
+      <p class="dress-signoff script figma-source-text"><span>Будем рады видеть вас нарядными и</span><span>счастливыми!</span></p>
+    </section>
+
+    <section class="wishes paper-section" id="wishes" aria-labelledby="wishes-title">
+      <img class="figma-layer reveal" id="wishes-heading-art" data-reveal-after="dress-note" data-reveal-after-ink data-reveal-gap="340" style="--x:79;--y:54;--w:222;--fh:37" src="assets/hd/wishes-heading.webp" width="222" height="37" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" id="wishes-gifts" data-reveal-after="wishes-heading-art" data-reveal-gap="300" style="--x:34;--y:94;--w:307;--fh:142" src="assets/hd/wishes-gifts.webp" width="307" height="142" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" id="wishes-flowers" data-reveal-after="wishes-gifts" data-reveal-gap="300" style="--x:30;--y:263;--w:315;--fh:207" src="assets/hd/wishes-flowers.webp" width="315" height="207" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" data-reveal-after="wishes-flowers" data-reveal-gap="300" style="--x:29;--y:500;--w:316;--fh:124" src="assets/hd/wishes-main.webp" width="316" height="124" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal figma-spark" id="wishes-spark-one" data-reveal-after="wishes-heading-art" data-reveal-gap="200" style="--x:316;--y:65;--w:21;--fh:24" src="assets/hd/wishes-spark-one.webp" width="21" height="24" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal figma-spark" id="wishes-spark-two" data-reveal-after="wishes-gifts" data-reveal-gap="240" style="--x:18;--y:237;--w:17;--fh:26" src="assets/hd/wishes-spark-two.webp" width="17" height="26" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal figma-spark" id="wishes-spark-three" data-reveal-after="wishes-flowers" data-reveal-gap="240" style="--x:333;--y:471;--w:20;--fh:19" src="assets/hd/wishes-spark-three.webp" width="20" height="19" alt="" aria-hidden="true" loading="lazy">
+      <h2 class="figma-source-text" id="wishes-title">Пожелания</h2>
+
+      <article class="figma-source-text"><h3>О подарках</h3><p>Если вы захотите порадовать нас, будем очень благодарны за вклад в бюджет нашей молодой семьи. Мы с радостью превратим его в маленькие и большие мечты, которые теперь будем воплощать вместе.</p></article>
+
+      <article class="figma-source-text"><h3>О цветах</h3><p>К сожалению, мы не успеем вдоволь насладиться красотой всех подаренных цветов. Поэтому будем рады, если вместо букета вы решите подарить нам небольшой памятный сувенир, вещицу или что-то, что ассоциируется у вас с нашей парой. Нам будет особенно приятно сохранить частичку ваших воспоминаний о нас.</p></article>
+
+      <article class="figma-source-text"><h3>О самом главном</h3><p>Пожалуйста, берите с собой хорошее настроение, улыбки и готовность танцевать до самого вечера. Именно из таких моментов складываются самые дорогие воспоминания.</p></article>
+    </section>
+
+    <section class="next-day paper-section" id="next-day" aria-labelledby="next-title">
+      <img class="figma-layer figma-surface" style="--x:22;--y:20;--w:331;--fh:303" src="assets/hd/next-day-paper.webp" width="331" height="303" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" data-reveal-group="next-day" style="--x:53;--y:46;--w:267;--fh:36" src="assets/hd/next-day-heading.webp" width="267" height="36" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" data-reveal-group="next-day" style="--x:44;--y:88;--w:288;--fh:109" src="assets/hd/next-day-text.webp" id="next-day-note" width="288" height="109" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" data-reveal-group="next-day" style="--x:192;--y:196;--w:137;--fh:125" src="assets/hd/dancers.webp" id="dancing-pair" width="137" height="125" alt="" aria-hidden="true" loading="lazy">
+      <div class="figma-source-text">
+        <h2 id="next-title">И на следующий день…</h2>
+        <p>Продолжим нашу встречу в уютной, совсем неформальной обстановке. Будем рады еще немного побыть вместе, поделиться историями и продлить это маленькое счастье.</p>
+      </div>
+    </section>
+
+    <section class="reply paper-section" id="reply" aria-labelledby="reply-title">
+      <div class="figma-layer reply-botanical reveal" style="--x:0;--y:-68;--w:99;--fh:139" aria-hidden="true">
+        <img class="reply-stem-up" src="assets/hd/reply-stem-up.webp" alt="" loading="lazy">
+        <img class="reply-stem-down" src="assets/hd/reply-stem-down.webp" alt="" loading="lazy">
+      </div>
+      <img class="figma-layer reveal" style="--x:30;--y:41;--w:315;--fh:161" id="reply-heading" src="assets/hd/reply-heading-and-copy.webp" width="315" height="161" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal calligraphy" id="reply-ink" style="--x:30;--y:107;--w:315;--fh:45;--ink-duration:1570ms" src="assets/hd/reply-script-ink.webp" width="315" height="45" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal figma-spark" id="reply-spark" style="--x:281;--y:45;--w:20;--fh:19.5" src="assets/hd/reply-sparks-matched.webp" width="20" height="20" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal reply-contact-art" style="--x:42;--y:683;--w:291;--fh:79" src="assets/hd/reply-organizer.webp" width="291" height="79" alt="" aria-hidden="true" loading="lazy">
+      <h2 class="figma-source-text" id="reply-title">Ответное письмо</h2>
+      <p class="reply-script script figma-source-text">мы будем ждать вашего ответа</p>
+      <p class="figma-source-text">Пожалуйста, подтвердите присутствие<br>до <time datetime="2027-04-01">1 апреля 2027</time></p>
+      <form id="rsvp">
+        <label class="reveal" for="guest-names">Имена приглашенных</label>
+        <textarea class="reveal" id="guest-names" name="names" rows="2" maxlength="400" required placeholder="Имя и фамилия каждого гостя&#10;с новой строки"></textarea>
+        <fieldset class="reveal">
+          <legend class="figma-source-text">Вы придете?</legend>
+          <label><input type="radio" name="attendance" value="yes" required> Да, с удовольствием</label>
+          <label><input type="radio" name="attendance" value="no"> К сожалению, не смогу</label>
+        </fieldset>
+        <fieldset id="transfer-choice" class="reveal">
+          <legend class="figma-source-text">Нужен ли трансфер от ЗАГСа до Royal Beach?</legend>
+          <label><input type="radio" name="transfer" value="yes" required> Да</label>
+          <label><input type="radio" name="transfer" value="no"> Нет</label>
+        </fieldset>
+        <div id="diet-choice" class="reveal">
+          <label for="diet">Пищевые ограничения (необязательно)</label>
+          <input id="diet" name="diet" maxlength="300" placeholder="Например, аллергия">
+        </div>
+        <button class="reveal" type="submit">Отправить ответ</button>
+        <p class="form-result" role="status" aria-live="polite"></p>
+      </form>
+      <p class="organizer figma-source-text">По вопросам о празднике обращайтесь<br>к нашему прекрасному организатору Дарье.</p>
+      <div class="contact"><a href="tel:+79216398438">+7 (921) 639-84-38</a><a href="https://t.me/dashuta_nazenceva" target="_blank" rel="noopener noreferrer">Telegram</a></div>
+    </section>
+
+    <footer class="signature paper-section" id="signature">
+      <img class="figma-layer figma-surface reveal" style="--x:0;--y:0;--w:375;--fh:162" src="assets/hd/signature-surface.webp" width="375" height="162" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal calligraphy" style="--x:67;--y:25;--w:241;--fh:68;--ink-duration:1430ms" src="assets/hd/signature-calligraphy.webp" id="signature-ink" width="241" height="68" alt="" aria-hidden="true" loading="lazy">
+      <img class="figma-layer reveal" style="--x:67;--y:99;--w:241;--fh:31" src="assets/hd/signature-names.webp" id="signature-names" width="241" height="31" alt="" aria-hidden="true" loading="lazy">
+      <div class="figma-source-text">
+        <p>С любовью,</p>
+        <p>Александр и Александра</p>
+      </div>
+    </footer>
+  </main>
+
+</body>
+</html>
